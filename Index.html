@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi perfil</title>
+  <link rel="stylesheet" href="Style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Beau+Rivage&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Farsan&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Farsan&family=Germania+One&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <script src="script.js"></script>
+  <div class="all">
+    <header>
+      <div class="ham">
+        <h1>Portafolio</h1>
+        <button type="button" class="b_hamburger" id="b_hamburger" aria-label="Abrir menú" aria-expanded="false">
+
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav id="Menu">
+        <ul>
+          <li><a href="#Quiensoy">¿Quien soy?</a></li>
+          <li><a href="#Habilidades">Mis Habilidades</a></li>
+          <li><a href="#Proyectos">Mis Proyectos</a></li>
+          <li><a href="#DatosContacto">Datos de Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="Quiensoy">
+        <h2>Angelica Pedraza Arteaga</h2>
+        <hr>
+           <div class="pimg">
+            <p>Mi nombre es <strong>Angelica Pedraza Arteaga</strong> y soy aprendiz del programa Análisis y Desarrollo
+              de
+              Software (ADSO)
+              del SENA. En este portafolio presento una recopilación de mis conocimientos, habilidades, proyectos y
+              experiencias adquiridas durante mi proceso de formación.</p>
+            <p>Como aprendiz, me encuentro en constante aprendizaje y crecimiento en el mundo de la tecnología,
+              desarrollando habilidades en programación, diseño y desarrollo de aplicaciones, bases de datos y solución
+              de
+              problemas mediante herramientas tecnológicas.
+            </p>
+            <p>
+              Este espacio refleja mi dedicación, creatividad y compromiso con mi formación profesional, así como mi
+              interés por adquirir nuevos conocimientos y enfrentar los retos del mundo del desarrollo de software.</p>
+          </div>
+    
+         <div class="E">
+              <img src="Img/sena-colombia-logo-png_seeklogo-280000.png" alt="Logo Sena">
+            </div>
+      </section>
+
+      <section id="Habilidades">
+        <h2>Mis habilidades</h2>
+        <hr>
+        <div id="Hab">
+          <article>
+            <h3>Habilidades blandas</h3>
+            <ol>
+              <li>Trabajo en equipo</li>
+              <li>Resolucion de conflictos</li>
+              <li>Adaptabilidad</li>
+              <li>Pensamiento critico</li>
+            </ol>
+          </article>
+          <article>
+            <h3>Habilidades tecnicas</h3>
+            <ol>
+              <li>Python</li>
+              <li>SQL Server</li>
+              <li>HTML</li>
+              <li>JavaScript</li>
+            </ol>
+          </article>
+          <article>
+            <h3>Habilidades adicionales</h3>
+            <ol>
+              <li>Ingles B2 Certificado</li>
+              <li>Manejo de redes sociales</li>
+            </ol>
+          </article>
+        </div>
+      </section>
+      <section id="Proyectos">
+        <h2>Mis proyectos</h2>
+        <hr>
+        <article>
+          <h3>Taquilla de cine</h3>
+          <div>
+            <textarea id="codigo" rows="10" cols="50">
+clientes=[]
+total=0
+Normal=45000
+Vip=60000
+Palomitas=45000
+FullExperience=60000
+
+a=int(input("Ingrese cuantos clintes se van a atender durante la sesión"))
+def menu (Opcion1=45000, Opcion2=60000):
+    print (f"Entrada normal con un costo de {Opcion1}")
+    print (f"Entrada VIP con un costo de {Opcion2}")
+
+def submenu (VipPalomitas=45000, VipFullExperience=60000):
+    print (f"VIP con Palomitas. Costo {VipPalomitas}")
+    print (f"VIP Full Experience (Palomitas y Bebida). Costo {VipFullExperience}")
+
+def metodopago (Opcion1="Efectivo", Opcion2="TarjetaCredito"):
+    print(f"metodo de pago {Opcion1} o {Opcion2}")
+
+for i in range (a):
+    nombre=str(input("Ingrese el nombre del cliente"))
+    clientes.append(f"Nombre {nombre}")
+    menu()
+    tipoEntrada=int(input("Ingrese 1 para selecionar la entrada normal o 2 para seleccionar la entrada VIP"))
+    clientes.append(f"Entrada {tipoEntrada}")
+    if tipoEntrada==2:
+        submenu()
+        servicio=int(input("Ingrese 1 para seleccionar la opcion con solo palomitas y 2 para selecionar la opcion VIP Full Experience"))
+        clientes.append(f"Servicio {servicio}")
+        if servicio==1:
+            total=total+Vip+Palomitas
+            totalcliente=Vip+Palomitas
+            clientes.append(f"Total a pagar {totalcliente}")
+            print(f"Valor total a pagar {totalcliente}")
+            metodopago()
+            pago=int(input("Ingrese 1 si es pago en efectivo o 2 si es pago con targeta de credito"))
+            clientes.append(f"Medio de pago {pago}")
+        elif servicio==2:
+            total=total+Vip+FullExperience
+            totalcliente=Vip+FullExperience
+            clientes.append(f"Total a pagar {totalcliente}")
+            print(f"Valor total a pagar {totalcliente}")
+            metodopago()
+            pago=int(input("Ingrese 1 si es pago en efectivo o 2 si es pago con targeta de credito"))
+            clientes.append(f"Medio de pago {pago}")
+    else:
+        total=total+Normal
+        totalcliente=Normal
+        clientes.append(f"Total a pagar {totalcliente}")
+        print(f"Valor total a pagar {totalcliente}")
+        metodopago()
+        pago=int(input("Ingrese 1 si es pago en efectivo o 2 si es pago con targeta de credito"))
+        clientes.append(f"Medio de pago {pago}")
+totalrecaudado=total
+print(f"El total de dinero recuadado en la sesión es de {totalrecaudado}")
+mostrarclientes= str(input("¿Desea ver la lista de clientes registrados durante la sesión?"))
+if mostrarclientes==" si" or mostrarclientes=="si":
+    print(clientes)
+    print("Sesión finalizada")
+else:
+    print("Sesión finalizada")
+    </textarea>
+
+            <br><br>
+
+            <button onclick="ejecutarPython()">Ejecutar código</button>
+
+            <h3>Resultado:</h3>
+            <pre id="resultado"></pre>
+          </div>
+
+        </article>
+        <article>
+          <h3>Base de datos de una biblioteca</h3>
+          <div id="BaseD">
+            <img src="Img/Screenshot 2026-12-01 161531.png" alt="">
+          </div>
+        </article>
+      </section>
+
+    </main>
+
+    <aside id="DatosContacto">
+      <h2>Datos de Contacto</h2>
+      <hr>
+      <div id="Contac">
+        <div>
+          <h3>Numero de Telefono</h3>
+          <p>315934099</p>
+          <img src="Img/telefone-logo-pardini-rel-gios-25.png" alt="">
+        </div>
+        <div>
+          <h3>Instagram</h3>
+          <p>@Angelica_PEdraza</p>
+          <img src="Img/instagram-icon-logo-symbol-free-png.webp" alt="">
+        </div>
+        <div>
+          <h3>LinkedIn</h3>
+          <p>Angelica Pedraza Arteaga</p>
+          <img src="Img/linkedIn_PNG8.png" alt="">
+        </div>
+        <div>
+          <h3>Correo Electronico</h3>
+          <p>angelica.pedrarteaga@gmail.com</p>
+          <img
+            src="Img/google-toolbar-icon-search-symbol-map-gmail-calendar-drive-photo-google-play-meet-chat-and-my-ad-center-free-png.webp"
+            alt="">
+        </div>
+
+      </div>
+
+    </aside>
+
+    <footer>
+      <p>© 2026 Mi perfil - Todos los derechos reservados</p>
+    </footer>
+  </div>
+</body>
+
+</html>

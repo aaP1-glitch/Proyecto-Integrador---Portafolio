@@ -1,0 +1,448 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primary-color: #cda853;
+    --secondary-color: #e6c779;
+    --dark: #111111;
+    --dark-card: #1c1c1c;
+    --light: #ffffff;
+    --gray: #bdbdbd;
+}
+
+body {
+    background-color: #080808;
+    color: var(--light);
+    font-family: "Farsan", cursive;
+}
+
+.all {
+    width: 95%;
+    max-width: 1400px;
+    margin: 20px auto;
+    background-color: var(--dark);
+    border: 1px solid #292929;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+header {
+    background-color: #151515;
+    padding: 40px;
+    border: 2px (--primary-color);
+}
+
+.ham {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-family: "Beau Rivage", cursive;
+    font-size: 55px;
+    font-weight: 400;
+    color: var(--primary-color);
+    text-align: center;
+}
+
+
+nav {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+}
+
+nav li {
+    display: block;
+    margin: 0;
+    background: transparent;
+    border: none;
+    font-family: "Farsan", cursive;
+}
+
+nav a {
+    display: block;
+    text-decoration: none;
+    color: var(--light);
+    background-color: var(--dark-card);
+    border: 1px solid var(--primary-color);
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: var(--primary-color);
+    color: var(--dark);
+    transform: translateY(-3px);
+}
+
+/* Botón hamburguesa */
+
+.b_hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.b_hamburger span {
+    width: 28px;
+    height: 3px;
+    background-color: var(--primary-color);
+    transition: 0.3s;
+}
+
+.b_hamburger.abierto span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.b_hamburger.abierto span:nth-child(2) {
+    opacity: 0;
+}
+
+.b_hamburger.abierto span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+section,
+aside {
+    padding: 50px 40px;
+    margin: 25px;
+    background-color: #171717;
+    border-radius: 12px;
+    border: 1px solid #353535;
+}
+
+h2 {
+    color: var(--primary-color);
+    text-align: center;
+    font-family: "Beau Rivage", cursive;
+    font-size: 42px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+hr {
+    width: 80%;
+    max-width: 500px;
+    height: 2px;
+    border: none;
+    background-color: var(--primary-color);
+    margin: 20px auto 35px;
+}
+
+h3 {
+    color: var(--primary-color);
+    font-family: "Germania One", system-ui;
+    font-size: 23px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+p {
+    color: var(--light);
+    font-family: "Farsan", cursive;
+    font-size: 19px;
+    line-height: 1.7;
+    animation: aparecer 1s ease-in-out;
+}
+
+.pimg {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.pimg p {
+    text-align: justify;
+}
+
+.E {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.E img {
+    width: 220px;
+    height: auto;
+    padding: 10px;
+    border: 2px solid var(--primary-color);
+    border-radius: 12px;
+    background-color: white;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+#BaseD {
+    display: flex;
+    justify-content: center;
+    margin: 25px;
+}
+
+#BaseD img {
+    width: 100%;
+    max-width: 750px;
+    border: 2px solid var(--primary-color);
+    border-radius: 10px;
+}
+
+
+#Hab {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+#Hab article {
+    background-color: var(--dark-card);
+    border: 1px solid var(--primary-color);
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+#Hab article:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 5px 20px #cda85330;
+}
+
+#Hab ol {
+    color: var(--light);
+    padding-left: 25px;
+    font-size: 19px;
+    line-height: 2;
+}
+
+
+#Proyectos article {
+    background-color: var(--dark-card);
+    padding: 25px;
+    margin: 30px auto;
+    border: 1px solid #444;
+    border-radius: 12px;
+    max-width: 1000px;
+}
+
+#Proyectos h3 {
+    margin-bottom: 25px;
+}
+
+#codigo {
+    width: 100%;
+    min-height: 250px;
+    padding: 15px;
+    background-color: #090909;
+    color: #e6c779;
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+    font-size: 14px;
+    resize: vertical;
+    line-height: 1.5;
+    overflow: auto;
+}
+
+#Proyectos button {
+    display: block;
+    margin: 20px auto;
+}
+
+
+button {
+    background-color: var(--primary-color);
+    color: var(--dark);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-family: "Farsan", cursive;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: var(--secondary-color);
+    transform: scale(1.05);
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid var(--secondary-color);
+    outline-offset: 4px;
+}
+
+#resultado {
+    background-color: #090909;
+    color: var(--light);
+    padding: 20px;
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+    min-height: 60px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+
+#Contac {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+#Contac > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+    background-color: var(--dark-card);
+    border: 1px solid var(--primary-color);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+#Contac > div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #cda85330;
+}
+
+#Contac img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    margin-top: 15px;
+    border: none;
+}
+
+
+footer {
+    background-color: #090909;
+    border-top: 2px solid var(--primary-color);
+    padding: 25px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+footer p {
+    color: var(--gray);
+    font-size: 17px;
+}
+
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+
+    .all {
+        width: 100%;
+        margin: 0;
+        border-radius: 0;
+    }
+
+    header {
+        padding: 15px 20px;
+    }
+
+    .ham {
+        justify-content: space-between;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    .b_hamburger {
+        display: flex;
+    }
+
+
+    #Menu {
+        display: none;
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    #Menu.abierto {
+        display: block;
+    }
+
+    #Menu ul {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    #Menu li {
+        width: 100%;
+        text-align: center;
+    }
+
+    #Menu a {
+        width: 100%;
+    }
+
+    section,
+    aside {
+        padding: 30px 20px;
+        margin: 15px;
+    }
+
+    h2 {
+        font-size: 35px;
+    }
+
+    #Hab {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #Contac {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pimg {
+        padding: 5px;
+    }
+}
+
+
